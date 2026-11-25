@@ -1,0 +1,15 @@
+const removeElements = (array, ...items) => {
+    for (const item of items) {
+        const index = array.indexOf(item);
+
+        if (index !== -1) {
+            array.splice(index, 1);
+        }
+    }
+};
+
+const toWatch = ['Monogatari', 'Fate Stay Night', 'Stalin`s Biography', 'TikTok', 'Miyabi Guide' , 'Alice Guide'];
+
+removeElements(toWatch, 'Miyabi Guide', 'A documentary about Chikatilo' , 'Stalin`s Biography'); 
+
+console.log(toWatch);
